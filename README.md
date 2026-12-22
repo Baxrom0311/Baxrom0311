@@ -7,9 +7,9 @@
 <img src="./assets/terminal.svg" width="100%" alt="Terminal card — Bakhrom, full-stack and embedded engineer from Uzbekistan. TypeScript, Python, C/C++, Kotlin, Dart; FastAPI, Django, NestJS; React, Next.js, Flutter; ESP32 and Windows drivers." />
 
 <p>
-  <a href="mailto:bahromreyimberganov0311@gmail.com"><img src="https://img.shields.io/badge/Email-bahromreyimberganov0311%40gmail.com-1f6feb?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://github.com/uni-nav"><img src="https://img.shields.io/badge/Org-uni--nav-1f6feb?style=flat-square&logo=github&logoColor=white" alt="uni-nav" /></a>
-  <a href="https://github.com/Baxrom0311?tab=repositories"><img src="https://img.shields.io/badge/Repositories-80%2B%20public-1f6feb?style=flat-square&logo=github&logoColor=white" alt="Repositories" /></a>
+  <a href="mailto:bahromreyimberganov0311@gmail.com"><img src="https://img.shields.io/badge/Email-bahromreyimberganov0311%40gmail.com-e60012?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://github.com/uni-nav"><img src="https://img.shields.io/badge/Org-uni--nav-e60012?style=flat-square&logo=github&logoColor=white" alt="uni-nav" /></a>
+  <a href="https://github.com/Baxrom0311?tab=repositories"><img src="https://img.shields.io/badge/Repositories-80%2B%20public-e60012?style=flat-square&logo=github&logoColor=white" alt="Repositories" /></a>
 </p>
 
 </div>
@@ -36,12 +36,9 @@
 
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Baxrom0311/Baxrom0311/output/profile-3d-contrib/profile-night-rainbow.svg" />
-  <img src="https://raw.githubusercontent.com/Baxrom0311/Baxrom0311/output/profile-3d-contrib/profile-green-animate.svg" width="100%" alt="3D contribution calendar with language and commit statistics" />
-</picture>
+<img src="https://raw.githubusercontent.com/Baxrom0311/Baxrom0311/output/profile-3d-contrib/profile-red.svg" width="100%" alt="3D contribution calendar with language and commit statistics" />
 
-<img src="https://streak-stats.demolab.com?user=Baxrom0311&theme=tokyonight&hide_border=true&background=0d1117&ring=58a6ff&fire=d29922&currStreakLabel=58a6ff" alt="Contribution streak" />
+<img src="https://streak-stats.demolab.com?user=Baxrom0311&theme=dark&hide_border=true&background=0d1117&ring=e60012&fire=ff3b3b&currStreakLabel=ff3b3b&sideLabels=f2e9dc&currStreakNum=f2e9dc&sideNums=f2e9dc&dates=8b949e&stroke=30363d" alt="Contribution streak" />
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Baxrom0311/Baxrom0311/output/github-contribution-grid-snake-dark.svg" />
