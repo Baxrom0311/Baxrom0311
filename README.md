@@ -28,7 +28,7 @@
 
 <img src="https://skillicons.dev/icons?i=ts,python,cpp,c,kotlin,dart,js,fastapi,django,nodejs,nestjs,postgres,redis&perline=13" alt="TypeScript, Python, C++, C, Kotlin, Dart, JavaScript, FastAPI, Django, Node.js, NestJS, PostgreSQL, Redis" />
 
-<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,flutter,androidstudio,arduino,raspberrypi,docker,linux,githubactions,pytorch&perline=13" alt="React, Next.js, Tailwind, Flutter, Android, Arduino, Raspberry Pi, Docker, Linux, GitHub Actions, PyTorch" />
+<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,flutter,androidstudio,arduino,firebase,docker,linux,githubactions,pytorch&perline=13" alt="React, Next.js, Tailwind, Flutter, Android, Arduino, Firebase, Docker, Linux, GitHub Actions, PyTorch" />
 
 </div>
 
