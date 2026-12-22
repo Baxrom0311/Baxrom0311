@@ -1,26 +1,36 @@
-name: Generate Snake
+name: Generate profile graphics
 
 on:
   schedule:
-    - cron: "0 */24 * * *"
+    - cron: "0 0 * * *"
   workflow_dispatch:
   push:
     branches:
       - main
 
+permissions:
+  contents: write
+
 jobs:
   generate:
-    permissions:
-      contents: write
     runs-on: ubuntu-latest
     steps:
-      - name: Generate snake.svg
+      - name: Generate snake
         uses: Platane/snk/svg-only@v3
         with:
-          github_user_name: Baxrom0311
+          github_user_name: ${{ github.repository_owner }}
           outputs: |
             dist/github-contribution-grid-snake.svg
             dist/github-contribution-grid-snake-dark.svg?palette=github-dark
+
+      - name: Generate 3D contribution calendar
+        uses: yoshi389111/github-profile-3d-contrib@v0.9.3
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          USERNAME: ${{ github.repository_owner }}
+
+      - name: Collect output
+        run: mv profile-3d-contrib dist/profile-3d-contrib
 
       - name: Push to output branch
         uses: crazy-max/ghaction-github-pages@v3
