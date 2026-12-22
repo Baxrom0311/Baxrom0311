@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 44" width="840" height="44" role="img" aria-label="Salom, dunyo! I make sensors talk to the cloud.">
+  <style>text { font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace; font-size: 20px; font-weight: 600; fill: #58a6ff; }</style>
+  <clipPath id="c0"><rect x="342" y="0" height="44" width="0"><animate attributeName="width" dur="16s" begin="0s" repeatCount="indefinite" values="0;160;160;0;0" keyTimes="0;0.09;0.215;0.245;1"/></rect></clipPath>
+  <text x="342" y="29" textLength="156" lengthAdjust="spacingAndGlyphs" clip-path="url(#c0)">Salom, dunyo!</text>
+  <clipPath id="c1"><rect x="228" y="0" height="44" width="0"><animate attributeName="width" dur="16s" begin="4s" repeatCount="indefinite" values="0;388;388;0;0" keyTimes="0;0.09;0.215;0.245;1"/></rect></clipPath>
+  <text x="228" y="29" textLength="384" lengthAdjust="spacingAndGlyphs" clip-path="url(#c1)">I make sensors talk to the cloud</text>
+  <clipPath id="c2"><rect x="162" y="0" height="44" width="0"><animate attributeName="width" dur="16s" begin="8s" repeatCount="indefinite" values="0;520;520;0;0" keyTimes="0;0.09;0.215;0.245;1"/></rect></clipPath>
+  <text x="162" y="29" textLength="516" lengthAdjust="spacingAndGlyphs" clip-path="url(#c2)">Firmware → backend → app, one pair of hands</text>
+  <clipPath id="c3"><rect x="174" y="0" height="44" width="0"><animate attributeName="width" dur="16s" begin="12s" repeatCount="indefinite" values="0;496;496;0;0" keyTimes="0;0.09;0.215;0.245;1"/></rect></clipPath>
+  <text x="174" y="29" textLength="492" lengthAdjust="spacingAndGlyphs" clip-path="url(#c3)">If it has a pin or an API, I'm interested</text>
+</svg>

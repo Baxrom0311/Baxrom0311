@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f6feb,100:58a6ff&height=190&section=header&text=Bakhrom&fontSize=64&fontColor=ffffff&fontAlignY=36&desc=Full-stack%20%C2%B7%20Embedded%20%C2%B7%20Applied%20AI&descSize=18&descAlignY=58" width="100%" alt="Bakhrom — Full-stack, Embedded, Applied AI" />
+<img src="./assets/header.svg" width="100%" alt="Bakhrom — Full-stack, Embedded, Applied AI" />
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2800&pause=900&color=58A6FF&center=true&vCenter=true&width=720&lines=Salom%2C+dunyo!+%F0%9F%87%BA%F0%9F%87%BF;I+make+sensors+talk+to+the+cloud;Firmware+%E2%86%92+backend+%E2%86%92+app%2C+one+pair+of+hands;If+it+has+a+pin+or+an+API%2C+I'm+interested" alt="Salom, dunyo! I make sensors talk to the cloud." />
+<img src="./assets/typing.svg" width="100%" alt="Salom, dunyo! I make sensors talk to the cloud." />
 
 <img src="./assets/terminal.svg" width="100%" alt="Terminal card — Bakhrom, full-stack and embedded engineer from Uzbekistan. TypeScript, Python, C/C++, Kotlin, Dart; FastAPI, Django, NestJS; React, Next.js, Flutter; ESP32 and Windows drivers." />
 
@@ -48,6 +48,6 @@
   <img src="https://raw.githubusercontent.com/Baxrom0311/Baxrom0311/output/github-contribution-grid-snake.svg" width="100%" alt="Contribution grid snake animation" />
 </picture>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:58a6ff,50:1f6feb,100:0d1117&height=90&section=footer" width="100%" alt="" />
+<img src="./assets/footer.svg" width="100%" alt="" />
 
 </div>
